@@ -1,0 +1,11 @@
+steps:
+  - name: Get-App-Token
+    id: get-app-token
+    uses: labdigital-main/action-gh-app-token@main
+    with:
+      app-id: ${{ vars.APP_ID }}
+      private-key: ${{ secrets.APP_PRIVATE_KEY }}
+      installation-id: ${{ vars.APP_INSTALLATION_ID }}
+  - name: Use-App-Token
+    with:
+      github-token: ${{ steps.get-app-token.outputs.app-token }}
