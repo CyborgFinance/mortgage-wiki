@@ -1,0 +1,9 @@
+- **Home**
+  - [Welcome](/)
+- **Sections**
+  - [First Time Buyers](/first-time-buyers/)
+  - [Home Movers](/home-movers/)
+  - [Home Owners](/home-owners/)
+  - [Buy-to-Let](/buy-to-let/)
+- **Reference**
+  - [Glossary](/glossary/)

@@ -1,0 +1,12 @@
+{
+  "name": "uk-mortgage-guide",
+  "version": "1.0.0",
+  "description": "Comprehensive UK mortgage documentation site for consumer lead generation",
+  "scripts": {
+    "dev": "docsify serve docs --port 3000 --open",
+    "preview": "docsify serve docs --port 3000"
+  },
+  "devDependencies": {
+    "docsify-cli": "^4.4.4"
+  }
+}

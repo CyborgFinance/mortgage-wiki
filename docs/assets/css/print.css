@@ -1,0 +1,38 @@
+@media print {
+  @page {
+    margin: 2cm;
+    size: A4;
+  }
+
+  .sidebar,
+  .app-nav,
+  .search {
+    display: none !important;
+  }
+
+  .content {
+    padding-top: 0 !important;
+    max-width: 100% !important;
+  }
+
+  .content .markdown-section {
+    max-width: 100% !important;
+  }
+
+  .markdown-section {
+    padding: 0 !important;
+  }
+
+  .markdown-section a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 8pt;
+    color: #666;
+  }
+
+  .cta-form input,
+  .cta-form select,
+  .cta-form textarea,
+  .cta-btn {
+    display: none !important;
+  }
+}
