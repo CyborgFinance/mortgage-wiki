@@ -1,0 +1,6 @@
+- [Overview](/home-movers/)
+- [Porting Your Mortgage](/home-movers/porting-mortgages.md)
+- [Managing a Property Chain](/home-movers/chain-management.md)
+- [Property Valuation](/home-movers/valuation.md)
+- [Conveyancing Guide](/home-movers/conveyancing.md)
+- [Glossary](/home-movers/glossary.md)

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UK Mortgage Guide — Your Path to Homeownership</title>
+  <meta name="description" content="Comprehensive UK mortgage guides for First Time Buyers, Home Movers, Home Owners, and Buy-to-Let investors. Free, expert-backed resources.">
+  <meta name="theme-color" content="#2563eb">
+  <link rel="icon" type="image/png" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏠</text></svg>">
+
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+  <link rel="stylesheet" href="assets/css/cta.css">
+  <link rel="stylesheet" href="assets/css/print.css" media="print">
+</head>
+<body>
+  <div id="app"></div>
+
+  <script>
+    window.$docsify = {
+      name: 'UK Mortgage Guide',
+      repo: '',
+      loadSidebar: '_sidebar.md',
+      subMaxLevel: 1,
+      auto2top: true,
+      topMargin: 20,
+      coverpage: true,
+
+      search: {
+        maxAge: 86400000,
+        paths: 'auto',
+        placeholder: 'Search guides...',
+        noData: 'No results found',
+        depth: 6
+      },
+
+      pagination: {
+        previousText: 'Previous section',
+        nextText: 'Next section',
+        crossChapter: true,
+        crossChapterText: true
+      },
+
+      plugins: []
+    };
+  </script>
+
+  <script src="//cdn.jsdelivr.net/npm/docsify@4/lib/docsify.min.js"></script>
+  <script src="//cdn.jsdelivr.net/npm/docsify@4/lib/plugins/search.min.js"></script>
+  <script src="//cdn.jsdelivr.net/npm/docsify-pagination@2/dist/docsify-pagination.min.js"></script>
+  <script src="_plugins/copy-code.js"></script>
+  <script src="_plugins/external-links.js"></script>
+  <script src="assets/js/cta.js"></script>
+</body>
+</html>
